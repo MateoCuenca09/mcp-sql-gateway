@@ -1,0 +1,22 @@
+# Data profiles for the demo database. All users and data are fictional.
+profiles:
+  analyst:
+    tables: [orders, products, customers]
+    masked_columns: [email, phone]
+    max_rows: 200
+    daily_quota: 100
+  finance:
+    tables: [orders, products, customers, invoices]
+    masked_columns: []
+    max_rows: 1000
+    daily_quota: 300
+  marketing:
+    tables: [products, orders]
+    masked_columns: []
+    max_rows: 100
+    daily_quota: 50
+
+users:
+  ana.analyst@example.com: analyst
+  fede.finance@example.com: finance
+  mia.marketing@example.com: marketing
