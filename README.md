@@ -3,6 +3,7 @@
 [![CI](https://github.com/MateoCuenca09/mcp-sql-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/MateoCuenca09/mcp-sql-gateway/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![M8ven Score](https://m8ven.ai/badge/mcp/mateocuenca09-mcp-sql-gateway-171yao?v=06ede871c9753b1d1629312cae152bea)](https://m8ven.ai/mcp/mateocuenca09-mcp-sql-gateway-171yao?s=readme)
 
 An **MCP (Model Context Protocol) server** that lets Claude or any MCP client query a SQL
 database in natural language, **without handing the LLM the keys to the warehouse**.
